@@ -1,8 +1,7 @@
 // Module: src/uuid.js
-// UUIDv7: 01a22e94-4a40-7010-915c-e920a0d84d7e
-// SemVer: 4.0.0
-// Timestamp: 2026-11-30T22:30:00Z
-// Payload-SHA256: 34662786328f209d7ced3d61615239aa391855b17c588c23a4b2df6976cd2a77
+// UUIDv7: 01a22ecb-38c0-700b-a244-3b277d82d057
+// SemVer: 4.0.2
+// SHA256: 34662786328f209d7ced3d61615239aa391855b17c588c23a4b2df6976cd2a77
 
 export class UUIDv7Generator {
   static lastTimestamp = -1;

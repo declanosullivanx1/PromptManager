@@ -1,80 +1,63 @@
 // Module: src/versioning.js
-// UUIDv7: 01a22e94-4a40-7018-b0e6-809497c27666
-// SemVer: 4.0.0
-// Timestamp: 2026-11-30T22:30:00Z
-// Payload-SHA256: 494aebb40717fc1deb12d8cfc181195779a6f26ba2b2972ac87ffaf67962a047
+// UUIDv7: 01a22ecb-38c0-700f-b373-7298b87eec40
+// SemVer: 4.0.2
+// SHA256: 579cc29a86d9bd92e8abd0bbc20bf88a32bc300dc61e1d01f8c7dc76f3adb977
 
 import { StorageError } from "./types.js";
 import { UUIDv7Generator } from "./uuid.js";
 
 export class VersioningEngine {
-  constructor(storageController) {
-    this.storageController = storageController;
-  }
+  constructor(storageController) { this.storageController = storageController; }
 
   createDraft(promptId) {
-    const snapshot = this.storageController.getSnapshot();
-    const prompt = snapshot.prompts.find((p) => p.id === promptId);
-    if (!prompt) throw new StorageError("RECORD_NOT_FOUND", `Prompt '${promptId}' not found.`);
-
-    const active = snapshot.versions.find((v) => v.id === prompt.active_version_id);
-    if (!active) throw new StorageError("RECORD_NOT_FOUND", "Active version missing on prompt.");
-
+    const snap = this.storageController.getSnapshot();
+    const prompt = snap.prompts.find((p) => p.id === promptId);
+    if (!prompt) throw new StorageError("RECORD_NOT_FOUND", "Prompt missing.");
+    const active = snap.versions.find((v) => v.id === prompt.active_version_id);
     return {
       promptId,
-      baseVersionId: active.id,
-      baseBody: active.body,
-      baseSystemNotes: active.system_notes,
-      body: active.body,
-      systemNotes: active.system_notes,
-      isDirty: false,
+      baseVersionId: active ? active.id : "",
+      baseBody: active ? active.body : "",
+      baseSystemNotes: active ? active.system_notes : "",
+      body: active ? active.body : "",
+      systemNotes: active ? active.system_notes : "",
+      isDirty: false
     };
   }
 
-  updateDraft(draft, newBody, newSystemNotes) {
-    const isDirty = newBody !== draft.baseBody || newSystemNotes !== draft.baseSystemNotes;
-    return { ...draft, body: newBody, systemNotes: newSystemNotes, isDirty };
+  updateDraft(draft, newBody, newNotes) {
+    const isDirty = newBody !== draft.baseBody || newNotes !== draft.baseSystemNotes;
+    return { ...draft, body: newBody, systemNotes: newNotes, isDirty };
   }
 
   commitNewVersion(draft) {
-    if (!draft.isDirty) throw new StorageError("INTEGRITY_LOCK", "Cannot save: Draft has not been modified.");
-    let createdVersion = null;
+    if (!draft.isDirty) throw new StorageError("INTEGRITY_LOCK", "Draft unmodified.");
+    let created = null;
 
-    const result = this.storageController.commitTransaction((envelope) => {
-      const prompt = envelope.prompts.find((p) => p.id === draft.promptId);
-      if (!prompt) throw new StorageError("RECORD_NOT_FOUND", "Prompt missing.");
-
-      const promptVersions = envelope.versions.filter((v) => v.prompt_id === draft.promptId && !v.is_branch);
-      const nextVersionNum = promptVersions.reduce((max, v) => Math.max(max, v.version_num), 0) + 1;
-      const timestamp = new Date().toISOString();
-
-      const versionRecord = Object.freeze({
+    this.storageController.commitTransaction((env) => {
+      const p = env.prompts.find((item) => item.id === draft.promptId);
+      const vers = env.versions.filter((v) => v.prompt_id === draft.promptId);
+      const nextNum = vers.reduce((m, v) => Math.max(m, v.version_num), 0) + 1;
+      const rec = {
         id: UUIDv7Generator.generate(),
         prompt_id: draft.promptId,
-        version_num: nextVersionNum,
+        version_num: nextNum,
         body: draft.body,
         system_notes: draft.systemNotes,
-        created_at: timestamp,
-        is_branch: false,
-      });
-
-      envelope.versions.push(versionRecord);
-      prompt.active_version_id = versionRecord.id;
-      prompt.updated_at = timestamp;
-
-      createdVersion = versionRecord;
+        created_at: new Date().toISOString()
+      };
+      env.versions.push(rec);
+      p.active_version_id = rec.id;
+      p.updated_at = rec.created_at;
+      created = rec;
     });
 
-    if (!result.success || !createdVersion) throw result.error || new Error("Failed to commit version.");
-    return createdVersion;
+    return created;
   }
 
-  getPromptHistory(promptId) {
-    const snapshot = this.storageController.getSnapshot();
-    return Object.freeze(
-      snapshot.versions
-        .filter((v) => v.prompt_id === promptId)
-        .sort((a, b) => a.version_num - b.version_num)
-    );
+  getPromptHistory(pId) {
+    return (this.storageController.getSnapshot().versions || [])
+      .filter((v) => v.prompt_id === pId)
+      .sort((a, b) => a.version_num - b.version_num);
   }
 }

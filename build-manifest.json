@@ -1,175 +1,207 @@
 {
   "files": {
+    ".gitignore": {
+      "bytes": 127,
+      "file_sha256": "4e44b82aa02a6a0382cac12d605b7c5c829c79e07e7111d87e4e3382a4ec30d4",
+      "payload_sha256": "4e44b82aa02a6a0382cac12d605b7c5c829c79e07e7111d87e4e3382a4ec30d4",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-7002-a9de-3ed89280d4d8"
+    },
+    ".nojekyll": {
+      "bytes": 42,
+      "file_sha256": "f3b664011d93f0236e0775bbb6471c04ddf751f80257e4e74d691852b139eadc",
+      "payload_sha256": "f3b664011d93f0236e0775bbb6471c04ddf751f80257e4e74d691852b139eadc",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-7001-8352-29eb639e7d41"
+    },
     "_headers": {
-      "bytes": 1260,
-      "file_sha256": "eee0eb50fc9fd14b2384b939f555b43f5947e726a5e59f2eff98766b6a2c1885",
+      "bytes": 1218,
+      "file_sha256": "7f4bf2ecb3555daabb24b8fa7a0a936a47f738eb300fc6fa7ee3b68e0c02fecb",
       "payload_sha256": "142af0526ff69c3db37d0e0895e16e8b12e822a4d6d54508d7acd1efe1639166",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-7004-81e8-e0d931692382"
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-7004-81e8-e0d931692382"
     },
     "_redirects": {
-      "bytes": 225,
-      "file_sha256": "3ee26fdc9aef8f1a81f0f2496d0c51f43e60c9bd5ab1faa06441af355da472c0",
-      "payload_sha256": "6b01dca830505a155fac341eacf5d241852ec91235163202d6ba90339d390719",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-7002-bdee-415bc5bdfd85"
+      "bytes": 337,
+      "file_sha256": "8584cf5b472f7a19627831b5fe5521bb29cd2595c59cbebad6374f016fd4966b",
+      "payload_sha256": "b623a892e180914dc2bcab87178911b35a7b3e5e6cada4076d22358362ad3464",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-7003-ae8a-51a7312f11dd"
     },
     "index.html": {
-      "bytes": 701,
-      "file_sha256": "77d02982f9a6ad27f8ec2aceabd8578236893569632dda9bba9e1e90778b8088",
-      "payload_sha256": "e9625ecb8674cc8a44902d27d6785aa4aa7bc7857138e884b972a98d266f3379",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-700b-af47-628274c9ae27"
+      "bytes": 666,
+      "file_sha256": "ab86b3dbf9488bb17e258cb2c554f6c7cf4db20ea412c8e531e5147202522750",
+      "payload_sha256": "ab86b3dbf9488bb17e258cb2c554f6c7cf4db20ea412c8e531e5147202522750",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-7008-a0c9-1a9980675143"
     },
     "manifest.json": {
-      "bytes": 1117,
-      "file_sha256": "df0c6d49a2ec49c1b510c101c4854fd539504220ce494eafe3e05b092cdf9c2a",
-      "payload_sha256": "df0c6d49a2ec49c1b510c101c4854fd539504220ce494eafe3e05b092cdf9c2a",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-7007-a25f-42d7aa95a786"
+      "bytes": 613,
+      "file_sha256": "b971bb277d9284d31aef4bd1c9dae7c8ec8562ab51415a26c96483f4b7915b8b",
+      "payload_sha256": "b971bb277d9284d31aef4bd1c9dae7c8ec8562ab51415a26c96483f4b7915b8b",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-7006-8227-f90c7a01a276"
     },
     "src/banner.js": {
-      "bytes": 1826,
-      "file_sha256": "389ca0d63e89e97447869718026083892be2803d45357b3e3ecd3bdd1da962fe",
-      "payload_sha256": "537ac49d465bfcb868955af37e5103d348a13a60c5d7b399d360f6e87a7de5fd",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-7021-badb-dd565204cc1d"
+      "bytes": 862,
+      "file_sha256": "247f3346f51314610577b8583595adcfb42558b4c1e6689d06a6727fbde60a88",
+      "payload_sha256": "950a6c14c9a876af7ce564ea895d29309c6b2610aef743c9174f709e0fbe4b89",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-7013-be20-b007f31cd7f0"
     },
     "src/diff.js": {
-      "bytes": 6323,
-      "file_sha256": "24a55b91606e553905003855dcd073acbfde711feae3c532e69ddcf9814014c4",
-      "payload_sha256": "41f709eb869fd7e5a61ea9e0aabee0384f4f2152f8dd3708375c11488c7b63f4",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-7017-bcb2-467d084af4e5"
+      "bytes": 1961,
+      "file_sha256": "9f6c8f8717356392e438e7470fd44c3f4639f50226082f12369751adddd6924e",
+      "payload_sha256": "34284e024cd40654cb0843ff82b473fdf64d318a4e313ffd24af0d7d8036a23a",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-700e-b0a4-8fa3bc101dd7"
     },
     "src/integrity.js": {
-      "bytes": 2249,
-      "file_sha256": "89bfab35c4ad8378c9bc96be6c038cf2fe981c68b29705953b610c404ecf4fd5",
-      "payload_sha256": "9ba9df4648d36951e922c25dcdabd6ec199ea433297420ff214eff4aa1bb86b5",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-701b-8b86-e5b4e4e375ba"
+      "bytes": 1659,
+      "file_sha256": "41708f8477e6c987f1b62e1ccdfde863d47fed9175688af4ba7c87b32e5f23fe",
+      "payload_sha256": "263ebdceb652a3f259a9a1f6a01980cc0b95697c5e62cc9f1e1fd40d7ac6069e",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-7010-835e-ee5f67e3245d"
     },
     "src/log_items.js": {
-      "bytes": 2524,
-      "file_sha256": "eb31e9a05b732307abec5b26f48fd2269c8caa90471cfc76c723029887265b25",
-      "payload_sha256": "f8c10b191826122a5de2cf0f7a534806acd42f8757ce875194030129a08c6bf6",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-701f-bca3-8f084cc6133e"
+      "bytes": 1283,
+      "file_sha256": "46043d01b603f4ccf76f0bf1f632501c061fa347764cf4f2a46f6db8ade465ba",
+      "payload_sha256": "08f780ed518928ab32f3145ffb1d31b060e176a019ed4da82d747e49cd90c19c",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-7012-a0c3-bf5366246039"
     },
     "src/main.js": {
-      "bytes": 9020,
-      "file_sha256": "d249097786a3d6c45e9902322e9e1a90af3056ca549252c0716a21a64eb5d956",
-      "payload_sha256": "c5e1206e0489a491423992eeb97666b64c32fe262f1f0636d732e63d75ed6eb3",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-7029-874b-bd7d9f291580"
+      "bytes": 7372,
+      "file_sha256": "039bb2652ffbaeb4fa2efe7e37770f2259cdacfb139c687387eebde6f5f14c33",
+      "payload_sha256": "28b7d912f81bc76b458590ffc71ba6186b6e44bae9d42c9c0d9e8f69eb0ff6f7",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-7019-9c3f-89dcd7d3306c"
     },
     "src/palette.js": {
-      "bytes": 5972,
-      "file_sha256": "d289cbbfa4fada294ebcf95193e933a095efe7cb80f432359576f9b4c853ff98",
-      "payload_sha256": "6ce473b43dcfd0c384a45c63196c9b99966a19a5afde34b85ccdb046bd949564",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-7027-be8b-904fb2eebb98"
+      "bytes": 1989,
+      "file_sha256": "07822d30b2f615c6ca60653f96325e87a76926334437c44d752237ef8f71eb9f",
+      "payload_sha256": "e5a95719ed07de5208e874b18e81d4ace3d001ca0cfcef4e0f64286f69826393",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-7016-aa0b-13cb9b565614"
     },
     "src/prompt_table.js": {
-      "bytes": 11143,
-      "file_sha256": "dbe82166c6846b92742efaf622cdf0b2a15ce58e60a7e4e6cbb9f28e366fc3db",
-      "payload_sha256": "e4701b8e1aa46a984b91a7a6e2e7e785d461d1746b8c9545107124d8c4cb77fa",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-7023-be3f-43d712ab72e3"
+      "bytes": 3642,
+      "file_sha256": "11f661b8a92754d54f6c83e0bb1b38d0ff1fa862a86a6a48bab1ebeddd60b0aa",
+      "payload_sha256": "6210a505865f620142a46e6c887e62d84266548c43d4da5b077bf77b9a642805",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-7017-a049-4621d89fb5f8"
+    },
+    "src/pwa_manager.js": {
+      "bytes": 497,
+      "file_sha256": "9a318dede03b7b01529f63c8ad4f70f9677745382e13b304632f2a65d12e647c",
+      "payload_sha256": "50f8e8604379322eba7d1b78a0b66f6ef144cb55cf5c3bb4f0904b3c5eb69fe4",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-7015-8ba6-0f8d10cc5f4d"
     },
     "src/serialization.js": {
-      "bytes": 4749,
-      "file_sha256": "3fa588ad6fdb1972f01fb51a30e8225cd19349a14289efe350bc25e8017c962f",
-      "payload_sha256": "484a19823cd11a67eb7433ca29dd8a0ac35c77417e35211bfbd9be10a550f841",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-701d-bc8c-54118c0e1393"
+      "bytes": 1666,
+      "file_sha256": "290dd551fbb1782785c64bc812a0a31a5b12327cb861c403f1f9c9ecada39f31",
+      "payload_sha256": "fc379bcb04734343c7c77d4e02548b21dea741a5da55c0354ce791934470bbd4",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-7011-a011-5ed62620157e"
     },
     "src/storage.js": {
-      "bytes": 5406,
-      "file_sha256": "db62c10e130920d3259dddfe400e2672264d9e7c0639f1ccfa75e75583649d80",
-      "payload_sha256": "7d603e4037474426b78a99211f4522898bdf31b55fe532d24a7c5280f15205ed",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-7013-a4fe-179449d551d1"
+      "bytes": 4392,
+      "file_sha256": "760127707629c27f82b488c362d6fddacc9c1aa878c3f00912734a7650d13c08",
+      "payload_sha256": "52ea65ccd7f294ea5f454c15ecec5dff1690c1176c99bb622596ebc126dea42d",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-700c-be6b-ab6a3cdc8b1b"
     },
     "src/styles.css": {
-      "bytes": 9980,
-      "file_sha256": "7d15fa98dfa5518824a23b6070069fb6a0dfbcdd4193826a3718a05a37c7194e",
-      "payload_sha256": "79f7367169c169918620dc97c6d46f45396c79e400146beb72cc3cafdbeb0bcf",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-700d-ada3-5c79e20febf2"
+      "bytes": 7124,
+      "file_sha256": "f12c2dd73639a6dd7d889c051a6b18eb1642e90fa721afaeecd486b0ed08a519",
+      "payload_sha256": "1daf3d900582012a43d3b5acafdbee100144334bb3c6c3177d11112e92f3d847",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-7009-8f0a-7c4a90f63f3a"
     },
     "src/taxonomy.js": {
-      "bytes": 3578,
-      "file_sha256": "776b31f518d8c021c059c917d9a7150bb535850d8f505a1e363356304c52eae1",
-      "payload_sha256": "dffb3803401e92e454590f18005aee60b8cf980895bc6d1f3bc50cfdbbd6e06c",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-7015-b638-ca68412a9675"
+      "bytes": 2476,
+      "file_sha256": "47894fa5edc65384ddb5900348e3ac0b2043b4e350add57ff57dbbd073247199",
+      "payload_sha256": "6dfa8a02655fb9e1d4ce26cf7450fd07ea5bac622a9bf282d7269c6bd2b45593",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-700d-94c5-5d2938996f9a"
+    },
+    "src/telemetry.js": {
+      "bytes": 2050,
+      "file_sha256": "ec887fda57ba76ac5e582d55c078479c15874ef746924e0a9b196a4ddba62446",
+      "payload_sha256": "7d75386ea38415e59dc046c10c1db82e2b9fc0616f3cdbd22b7e6a994e0816f7",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-7014-8402-c66bb7829288"
     },
     "src/types.js": {
-      "bytes": 423,
-      "file_sha256": "8e7ec8c4d911c454b4b45ecbacb1fb775b8c97a2c2dfe3ec4bae7ce7e879ee1e",
+      "bytes": 380,
+      "file_sha256": "6a0bdbab93d1da2ca760254379370bbaece5192e1efd0a5f5aadf059939e4a48",
       "payload_sha256": "fedf10f7bb870399994c8383598c3ba7c020e71452aa3bc2a02d3659d25d6533",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-700f-89c3-ae65525296e4"
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-700a-99dc-b7055fcdb28b"
     },
     "src/uuid.js": {
-      "bytes": 1532,
-      "file_sha256": "2a5727daf051f3263491664fadf6c3e13a2f3a6ec94e87475d0132da60138ced",
+      "bytes": 1489,
+      "file_sha256": "1e7049bd0d5db1c6b81f2a114597481b72a66f7e0dc40e23fb93050b9fb5be10",
       "payload_sha256": "34662786328f209d7ced3d61615239aa391855b17c588c23a4b2df6976cd2a77",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-7011-8278-e484f0edfc75"
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-700b-a244-3b277d82d057"
     },
     "src/versioning.js": {
-      "bytes": 2847,
-      "file_sha256": "aca3d9ff29ad8c0e7c10346544a602ecc26882cc5d9e323b6302decdc4683720",
-      "payload_sha256": "494aebb40717fc1deb12d8cfc181195779a6f26ba2b2972ac87ffaf67962a047",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-7019-8e18-2e286582410a"
+      "bytes": 2210,
+      "file_sha256": "9463fb4a32eef6a13e12bba97389fdada5cfd81bef6547bb462c837734db4358",
+      "payload_sha256": "579cc29a86d9bd92e8abd0bbc20bf88a32bc300dc61e1d01f8c7dc76f3adb977",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-700f-b373-7298b87eec40"
     },
     "src/workspace.js": {
-      "bytes": 32684,
-      "file_sha256": "6d610d9a1d0f7c8f9f4499456bcc97e6ddf8390bc2442db0d73b7659464773e7",
-      "payload_sha256": "9e57d5af69d20dfc2d5dfe9f261366d00d3b12e9aa1cc9d24c34b5fe72617033",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-7025-8f42-1aaedc5ee1a7"
+      "bytes": 4034,
+      "file_sha256": "3c6e9857b6d5b70e5c40acfecc1c337a28f132458810ff7a494a0e15ecdd7b29",
+      "payload_sha256": "4f585918edb09b9c4c06bb9180fe5ad0b08d94650e2ea4dcac6aefcfc56ccf73",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-7018-925b-566e2d71217f"
     },
     "sw.js": {
-      "bytes": 3027,
-      "file_sha256": "de7ffedda8ba7871ffd19d91a145cdcdd365ab5a1896d513333d4de6274fb92e",
-      "payload_sha256": "347d414a9eb17da6a9e68876ac9f89a10e2a829ded33436ff383581005d2926c",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-7009-9706-277ed73db6de"
+      "bytes": 2028,
+      "file_sha256": "c921a92b31de7cdc1a5fd6889aba73b1b8bf13368681368f978f8b484d09e2fc",
+      "payload_sha256": "63daee2927a641f97f273baecdcd3edd8c3e9aab6fa7e76fe2a913562e434770",
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-7007-93bf-67a4260bf9a2"
     },
     "theme-loader.js": {
-      "bytes": 699,
-      "file_sha256": "b7787180afd285daff25a1a980c39ef4d2fa13c262859d7d9c7426ac7ef2d23c",
+      "bytes": 656,
+      "file_sha256": "a2db7defb0931209d4102210dbf9b7eea7e4d36f847c47703fac16c939e2744f",
       "payload_sha256": "3dfaf508d46e29d4f842cb10f5208cfab0e0eec21b47b25305ba736a46c6eb6e",
-      "semver": "4.0.0",
-      "timestamp": "2026-11-30T22:30:00Z",
-      "uuidv7": "01a22e94-4a40-7006-8180-2a3354351c40"
+      "semver": "4.0.2",
+      "timestamp": "2026-11-30T23:30:00Z",
+      "uuidv7": "01a22ecb-38c0-7005-91cb-a9440a4c1c3d"
     }
   },
   "manifest_version": "1.0.0",
-  "semver": "4.0.0",
-  "timestamp": "2026-11-30T22:30:00Z"
+  "semver": "4.0.2",
+  "timestamp": "2026-11-30T23:30:00Z"
 }

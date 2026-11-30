@@ -1,12 +1,10 @@
 // Module: sw.js
-// UUIDv7: 01a22e94-4a40-7008-babd-c2f8f1fb623d
-// SemVer: 4.0.0
-// Timestamp: 2026-11-30T22:30:00Z
-// Payload-SHA256: 347d414a9eb17da6a9e68876ac9f89a10e2a829ded33436ff383581005d2926c
+// UUIDv7: 01a22ecb-38c0-7007-93bf-67a4260bf9a2
+// SemVer: 4.0.2
+// SHA256: 63daee2927a641f97f273baecdcd3edd8c3e9aab6fa7e76fe2a913562e434770
 
-const CACHE_NAME = "promptmanager-v4.0.0-cache";
-
-const STATIC_PRECACHE_URLS = [
+const CACHE_NAME = "promptmanager-v4.0.2";
+const ASSETS = [
   "./",
   "./index.html",
   "./theme-loader.js",
@@ -22,49 +20,16 @@ const STATIC_PRECACHE_URLS = [
   "./src/integrity.js",
   "./src/serialization.js",
   "./src/log_items.js",
-  "./src/audit.js",
+  "./src/telemetry.js",
   "./src/banner.js",
   "./src/prompt_table.js",
   "./src/workspace.js",
-  "./src/variables.js",
-  "./src/tokenizer.js",
-  "./src/indexeddb_archive.js",
-  "./src/broadcast.js",
-  "./src/conflict_resolver.js",
-  "./src/dlp_scanner.js",
-  "./src/test_suite.js",
-  "./src/provenance.js",
   "./src/pwa_manager.js",
-  "./src/taxonomy_visualizer.js",
-  "./src/transpiler.js",
-  "./src/linter.js",
-  "./src/palette.js",
-  "./src/hyperparameters.js",
-  "./src/branching.js",
-  "./src/changelog_engine.js",
-  "./src/eval_exporter.js",
-  "./src/topology_graph.js",
-  "./src/vector_catalog.js",
-  "./src/remote_sync.js",
-  "./src/voice.js",
-  "./src/crypto_vault.js",
-  "./src/transclusion.js",
-  "./src/schema_builder.js",
-  "./src/compressor.js",
-  "./src/editor_syntax.js",
-  "./src/webgpu_runner.js",
-  "./src/duckdb_engine.js",
-  "./src/pqc_signer.js",
-  "./src/p2p_collab.js",
-  "./src/elo_arena.js",
-  "./src/zk_proof.js",
-  "./src/webauthn_vault.js",
-  "./src/diff_privacy.js",
-  "./src/python_sandbox.js"
+  "./src/palette.js"
 ];
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE_NAME).then((c) => c.addAll(STATIC_PRECACHE_URLS)));
+  e.waitUntil(caches.open(CACHE_NAME).then((c) => c.addAll(ASSETS)));
 });
 
 self.addEventListener("activate", (e) => {
@@ -96,12 +61,11 @@ self.addEventListener("fetch", (e) => {
 
   e.respondWith(
     caches.match(req).then((cached) => {
-      if (cached) return cached;
-      return fetch(req).then((netRes) => {
-        if (!netRes || netRes.status !== 200 || netRes.type !== "basic") return netRes;
-        const toCache = netRes.clone();
-        caches.open(CACHE_NAME).then((c) => c.put(req, toCache));
-        return netRes;
+      return cached || fetch(req).then((res) => {
+        if (!res || res.status !== 200 || res.type !== "basic") return res;
+        const resClone = res.clone();
+        caches.open(CACHE_NAME).then((c) => c.put(req, resClone));
+        return res;
       });
     })
   );

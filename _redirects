@@ -1,7 +1,11 @@
 # Module: _redirects
-# UUIDv7: 01a22e94-4a40-7001-bd4a-c861e522a1e4
-# SemVer: 4.0.0
-# Timestamp: 2026-11-30T22:30:00Z
-# Payload-SHA256: 6b01dca830505a155fac341eacf5d241852ec91235163202d6ba90339d390719
+# UUIDv7: 01a22ecb-38c0-7003-ae8a-51a7312f11dd
+# SemVer: 4.0.2
+# SHA256: b623a892e180914dc2bcab87178911b35a7b3e5e6cada4076d22358362ad3464
 
-/*    /index.html   200
+# Prevent asset 404s from rewriting to index.html
+/src/*        /src/:splat   404
+/theme-loader.js /theme-loader.js 404
+
+# SPA Catch-all fallback
+/*            /index.html   200

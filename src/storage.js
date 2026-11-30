@@ -1,8 +1,7 @@
 // Module: src/storage.js
-// UUIDv7: 01a22e94-4a40-7012-8d1c-48182467d336
-// SemVer: 4.0.0
-// Timestamp: 2026-11-30T22:30:00Z
-// Payload-SHA256: 7d603e4037474426b78a99211f4522898bdf31b55fe532d24a7c5280f15205ed
+// UUIDv7: 01a22ecb-38c0-700c-be6b-ab6a3cdc8b1b
+// SemVer: 4.0.2
+// SHA256: 52ea65ccd7f294ea5f454c15ecec5dff1690c1176c99bb622596ebc126dea42d
 
 import { StorageError } from "./types.js";
 
@@ -74,12 +73,8 @@ export class StorageController {
     } catch (err) {
       this.inMemoryCache = previousSnapshot;
 
-      if (this.isQuotaExceededError(err)) {
-        const quotaError = new StorageError(
-          "QUOTA_EXCEEDED",
-          "Browser storage capacity exceeded. Please export your data and purge resolved historical logs.",
-          err
-        );
+      if (err instanceof DOMException && (err.code === 22 || err.code === 1014 || err.name === "QuotaExceededError")) {
+        const quotaError = new StorageError("QUOTA_EXCEEDED", "Storage quota exceeded.", err);
         this.dispatchAlertEvent("storage:quota-exceeded", quotaError.message);
         return { success: false, error: quotaError };
       }
@@ -95,30 +90,13 @@ export class StorageController {
   }
 
   validateSchema(payload) {
-    if (typeof payload !== "object" || payload === null) {
-      throw new StorageError("SCHEMA_CORRUPTION", "Payload must be a non-null object.");
-    }
-    if (payload.schema_version !== SCHEMA_VERSION) {
-      throw new StorageError("SCHEMA_CORRUPTION", `Invalid schema_version: ${payload.schema_version}`);
-    }
-    if (payload.theme !== "light" && payload.theme !== "dark") {
-      throw new StorageError("SCHEMA_CORRUPTION", "Invalid theme attribute.");
-    }
-    if (!payload.updated_at || isNaN(Date.parse(payload.updated_at))) {
-      throw new StorageError("SCHEMA_CORRUPTION", "Invalid updated_at timestamp.");
-    }
+    if (typeof payload !== "object" || payload === null) throw new StorageError("SCHEMA_CORRUPTION", "Payload must be object.");
+    if (payload.schema_version !== SCHEMA_VERSION) throw new StorageError("SCHEMA_CORRUPTION", "Schema version mismatch.");
+    if (payload.theme !== "light" && payload.theme !== "dark") throw new StorageError("SCHEMA_CORRUPTION", "Invalid theme.");
 
     const collections = ["categories", "pipelines", "workflows", "prompts", "versions", "log_items"];
     for (const key of collections) {
-      if (!Array.isArray(payload[key])) {
-        throw new StorageError("SCHEMA_CORRUPTION", `Required collection '${key}' must be an array.`);
-      }
-      for (let i = 0; i < payload[key].length; i++) {
-        const item = payload[key][i];
-        if (typeof item !== "object" || item === null || typeof item.id !== "string" || item.id.trim() === "") {
-          throw new StorageError("SCHEMA_CORRUPTION", `Collection '${key}' contains malformed entity at index ${i}.`);
-        }
-      }
+      if (!Array.isArray(payload[key])) throw new StorageError("SCHEMA_CORRUPTION", `Missing collection: ${key}`);
     }
   }
 
@@ -133,8 +111,6 @@ export class StorageController {
       prompts: [],
       versions: [],
       log_items: [],
-      snippets: [],
-      exemplars: [],
       test_fixtures: []
     };
   }
@@ -143,15 +119,8 @@ export class StorageController {
     this.storageBackend.setItem(STORAGE_KEY, JSON.stringify(envelope));
   }
 
-  isQuotaExceededError(err) {
-    return (
-      err instanceof DOMException &&
-      (err.code === 22 || err.code === 1014 || err.name === "QuotaExceededError" || err.name === "NS_ERROR_DOM_QUOTA_REACHED")
-    );
-  }
-
   dispatchAlertEvent(eventName, message) {
-    if (typeof window !== "undefined" && typeof window.dispatchEvent === "function") {
+    if (typeof window !== "undefined") {
       window.dispatchEvent(new CustomEvent(eventName, { detail: { message, timestamp: new Date().toISOString() } }));
     }
   }

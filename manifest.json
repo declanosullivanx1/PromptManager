@@ -1,22 +1,14 @@
 {
   "name": "PromptManager Production",
   "short_name": "PromptManager",
-  "description": "Autonomous Client-Side Prompt Management System",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#090d16",
   "theme_color": "#2563eb",
-  "orientation": "any",
   "icons": [
     {
       "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192' width='192' height='192'%3E%3Crect width='192' height='192' rx='32' fill='%232563eb'/%3E%3Cpath d='M48 64h96M48 96h64M48 128h80' stroke='%23ffffff' stroke-width='16' stroke-linecap='round'/%3E%3C/svg%3E",
       "sizes": "192x192",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512' width='512' height='512'%3E%3Crect width='512' height='512' rx='64' fill='%232563eb'/%3E%3Cpath d='M128 160h256M128 256h160M128 352h200' stroke='%23ffffff' stroke-width='36' stroke-linecap='round'/%3E%3C/svg%3E",
-      "sizes": "512x512",
       "type": "image/svg+xml",
       "purpose": "any maskable"
     }
